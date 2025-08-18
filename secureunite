@@ -3,39 +3,30 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>SecureUnite Services</title>
+  <title>SecureUnite Securities & Facilities Services Pvt. Ltd.</title>
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
   <style>
     * {margin:0; padding:0; box-sizing:border-box;}
     body {font-family:'Montserrat', sans-serif; color:#fff; background:#0a1a2f;}
-    header {position:fixed; top:0; width:100%; display:flex; justify-content:space-between; align-items:center; padding:20px 50px; background:rgba(10,26,47,0.8); z-index:1000;}
+    header {position:fixed; top:0; width:100%; display:flex; justify-content:space-between; align-items:center; padding:20px 40px; background:rgba(10,26,47,0.85); z-index:1000;}
+    header h1 {font-size:1.2rem; font-weight:700; color:#00c896;}
     header nav a {color:#fff; margin:0 15px; text-decoration:none; font-weight:600;}
     header nav a:hover {color:#00c896;}
-
     /* Logo Shield */
     .logo svg {height:40px; fill:#00c896;}
 
-    section {min-height:100vh; display:flex; align-items:center; justify-content:center; flex-direction:column; text-align:center; padding:80px 20px;}
+    section {min-height:100vh; display:flex; align-items:center; justify-content:center; flex-direction:column; text-align:center; padding:100px 20px 60px;}
     h1, h2 {margin-bottom:20px; font-weight:700;}
     p {margin-bottom:15px; line-height:1.6;}
 
-  <!-- Home Section -->
-<section id="home">
-
-  <div class="content">
-    <h1 style="font-size:3rem; font-weight:700; color:#00c896;">
-      SecureUnite Securities & Facilities Pvt. Ltd.
-    </h1>
-    <h2 style="font-size:1.5rem; margin-top:10px; font-weight:400; color:#fff;">
-      Security Guards | Bouncers | Housekeeping | Waiters
-    </h2>
-    <p style="margin:20px 0; font-size:1.1rem; max-width:700px; color:#ddd;">
-      Providing trusted manpower and security solutions to safeguard your business and ensure smooth facility management.
-    </p>
-    <button class="btn" onclick="document.getElementById('quoteModal').style.display='flex'">Request a Quote</button>
-  </div>
-
-</section>
+    /* Home Section */
+    #home {background:url('https://images.unsplash.com/photo-1521540216272-a50305cd4421?ixlib=rb-4.0.3&auto=format&fit=crop&w=1950&q=80') center/cover no-repeat; position:relative;}
+    #home::after {content:""; position:absolute; top:0; left:0; right:0; bottom:0; background:rgba(10,26,47,0.6);}
+    #home .content {position:relative; z-index:1;}
+    #home h1 {font-size:2.2rem; margin-bottom:20px; color:#fff;}
+    #home h2 {font-size:1.3rem; margin-bottom:30px; color:#ddd;}
+    .btn {background:#00c896; color:#fff; padding:12px 24px; border:none; border-radius:6px; font-size:1rem; cursor:pointer;}
+    .btn:hover {background:#009f73;}
 
     /* About Section */
     #about {background:#0f2547; display:flex; flex-direction:column; gap:30px;}
@@ -43,14 +34,21 @@
     .box {flex:1 1 300px; background:#122b56; padding:30px; border-radius:12px; box-shadow:0 4px 15px rgba(0,0,0,0.3);}
     .box h2 {color:#00c896;}
 
+    /* Services Section */
+    #services {background:#0a1f3b;}
+    .grid {display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:20px; width:100%; max-width:1000px;}
+    .card {background:#122b56; border-radius:12px; overflow:hidden; box-shadow:0 4px 12px rgba(0,0,0,0.3);}
+    .card img {width:100%; height:200px; object-fit:cover;}
+    .card h3 {padding:15px; color:#00c896;}
+
     /* Contact Section */
-    #contact {background:url('https://images.unsplash.com/photo-1496307042754-b4aa456c4a2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1950&q=80') center/cover no-repeat; position:relative;}
+    #contact {background:url('https://images.unsplash.com/photo-1497366216548-37526070297c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1950&q=80') center/cover no-repeat; position:relative;}
     #contact::after {content:""; position:absolute; top:0; left:0; right:0; bottom:0; background:rgba(10,26,47,0.7);}
     #contact .content {position:relative; z-index:1; max-width:800px;}
 
     footer {padding:20px; text-align:center; background:#091320;}
 
-    /* Quote Form Modal */
+    /* Modal */
     .modal {display:none; position:fixed; z-index:2000; left:0; top:0; width:100%; height:100%; background:rgba(0,0,0,0.6); align-items:center; justify-content:center;}
     .modal-content {background:#fff; color:#000; padding:30px; border-radius:10px; width:90%; max-width:400px; text-align:left;}
     .modal-content h2 {margin-bottom:15px;}
@@ -63,28 +61,27 @@
   <!-- Header -->
   <header>
     <div class="logo">
-      <!-- Inline SVG Logo -->
-      <svg viewBox="0 0 64 64">
-        <path d="M32 2l26 10v18c0 15.46-10.74 29.74-26 34C16.74 59.74 6 45.46 6 30V12z"/>
-        <text x="32" y="38" font-size="14" text-anchor="middle" fill="#fff" font-family="Montserrat" font-weight="700">SU</text>
-      </svg>
+      <svg viewBox="0 0 64 64"><path d="M32 2l26 10v18c0 15.46-10.74 29.74-26 34C16.74 59.74 6 45.46 6 30V12z"/></svg>
     </div>
+    <h1>SecureUnite Securities & Facilities Services Pvt. Ltd.</h1>
     <nav>
       <a href="#home">Home</a>
       <a href="#about">About</a>
+      <a href="#services">Services</a>
       <a href="#contact">Contact</a>
     </nav>
   </header>
 
-  <!-- Home Section -->
+  <!-- Home -->
   <section id="home">
     <div class="content">
       <h1>Peace of Mind. Power to Grow.</h1>
+      <h2>Your Trusted Partner in Security & Manpower Solutions</h2>
       <button class="btn" onclick="document.getElementById('quoteModal').style.display='flex'">Request a Quote</button>
     </div>
   </section>
 
-  <!-- About Section -->
+  <!-- About -->
   <section id="about">
     <div class="boxes">
       <div class="box">
@@ -109,7 +106,30 @@
     </div>
   </section>
 
-  <!-- Contact Section -->
+  <!-- Services -->
+  <section id="services">
+    <h2>Our Services</h2>
+    <div class="grid">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1593085511150-24d0dd89f3e3?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Security Guard">
+        <h3>Security Guards</h3>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1630409350159-5c8a64a96b86?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Bouncer">
+        <h3>Bouncers</h3>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1605296867304-46d5465a13f1?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Housekeeping">
+        <h3>Housekeeping</h3>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Waiter Service">
+        <h3>Waiter Service</h3>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
   <section id="contact">
     <div class="content">
       <h2>Contact Us</h2>
@@ -117,15 +137,15 @@
       <p>✉️ secureuniteservices@gmail.com</p>
       <p>📍 Gr-12, Ambedkar Nagar, Tulshet Pada, Ganvdevi Road, Bhandup (W), Mumbai 400078</p>
       <br>
-      <p><em>"We believe in growing together—whether with our clients or our team. Delivering quality service and building trust are our top priorities. Our mission is excellence in every step, and our vision is shared success for everyone we work with."</em></p>
+      <p><em>"We believe in growing together—whether with our clients or our team. Delivering quality service and building trust are our top priorities."</em></p>
     </div>
   </section>
 
   <footer>
-    © 2025 SecureUnite Services Pvt. Ltd. | All Rights Reserved
+    © 2025 SecureUnite Securities & Facilities Services Pvt. Ltd. | All Rights Reserved
   </footer>
 
-  <!-- Request Quote Modal -->
+  <!-- Quote Modal -->
   <div id="quoteModal" class="modal">
     <div class="modal-content">
       <span class="close" onclick="document.getElementById('quoteModal').style.display='none'">&times;</span>
@@ -144,9 +164,10 @@
     // Close modal when clicking outside
     window.onclick = function(e) {
       let modal = document.getElementById('quoteModal');
-      if (e.target == modal) { modal.style.display = "none"; }
+      if (e.target == modal) {
+        modal.style.display = "none";
+      }
     }
   </script>
-
 </body>
 </html>
