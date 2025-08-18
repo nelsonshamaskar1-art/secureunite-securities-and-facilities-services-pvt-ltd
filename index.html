@@ -19,23 +19,42 @@
     h1, h2 {margin-bottom:20px; font-weight:700;}
     p {margin-bottom:15px; line-height:1.6;}
 
-   #home {
+  #home {
   background: url('team.jpeg') center/cover no-repeat;
   position: relative;
   height: 100vh;
   display: flex;
-  justify-content: center;
-  align-items: flex-end; /* move content to bottom */
+  flex-direction: column;
+  justify-content: flex-end; /* content neeche */
+  align-items: center;       /* content center horizontally */
   text-align: center;
-  padding-bottom: 60px; /* add spacing from bottom */
+  padding-bottom: 60px; /* niche se thoda gap */
 }
 
-#home h1, 
-#home p, 
-#home a {
-  color: white; /* text visible on dark background */
-  text-shadow: 2px 2px 8px rgba(0,0,0,0.7); /* better visibility */
+#home h1 {
+  font-size: 2.5rem;
+  color: white;
+  margin-bottom: 20px;
+  text-shadow: 2px 2px 5px rgba(0,0,0,0.6);
 }
+
+#home .btn {
+  font-size: 1.2rem;
+  padding: 12px 28px;
+  border-radius: 6px;
+  background: #ff4d4d;  /* red highlight */
+  color: white;
+  font-weight: bold;
+  text-decoration: none;
+  transition: 0.3s;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.3);
+}
+
+#home .btn:hover {
+  background: #cc0000;  /* hover pe dark red */
+  transform: scale(1.05);
+}
+
 
     
     /* About Section */
